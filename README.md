@@ -102,5 +102,3 @@ docs/     code guide and API reference
 - The automated tests from the earlier milestones have not yet been brought up to date for the new features, so `npm test` will report failures until they are. That is the next step when you want them.
 - Not built: sending real email or calendar invites (drafts are copied by hand), sign-in through Google or Microsoft, OCR for scanned resumes, file storage outside the database, and links to a background-check vendor or an e-signature service.
 - Files are kept inside the SQLite database (up to 5 MB each). Moving them to object storage is a later step.
-#   H i r e T r a c k e r  
- 
